@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ACCESS OVERRIDE DETECTED</title>
+
+    <!-- IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            background: black;
+            color: #f2f2f2;
+            font-family: 'IBM Plex Mono', monospace;
+
+            display: flex;
+            flex-direction: row;
+
+            cursor: url('https://cdn.cursors-4u.net/previews/arrow-69a49223-50.webp'), auto;
+        }
+
+        a:hover,
+        button:hover {
+            cursor: url('https://cdn.cursors-4u.net/previews/uparrow-631f8471.webp'), pointer;
+        }
+
+        .terminal-text {
+            font-family: 'VT323', monospace;
+            font-size: 1.2rem;
+            color: #d9a024;
+            margin-top: 40px;
+        }
+
+        .side-panel {
+            display: flex;
+            flex-direction: column;
+            width: 220px;
+            padding: 20px;
+            border-right: 1px solid #333;
+        }
+
+        @keyframes typing {
+            from { width: 0; }
+            to { width: 100%; }
+        }
+
+        @keyframes blink {
+            0% { border-right-color: rgba(255,140,0,1); }
+            50% { border-right-color: transparent; }
+            100% { border-right-color: rgba(255,140,0,1); }
+        }
+
+        .terminal-type {
+            font-family: 'VT323', monospace;
+            font-size: 1.4rem;
+            color: #ff8c00;
+
+            width: 0;
+            white-space: nowrap;
+            overflow: hidden;
+            border-right: 2px solid #ff8c00;
+
+            animation: typing 3s steps(30) forwards,
+                       blink 0.7s step-end infinite;
+        }
+
+        #icon-btn {
+            background: none;
+            border: none;
+            padding: 0;
+            margin-bottom: 20px;
+            cursor: pointer;
+        }
+
+        #icon-btn img {
+            width: 64px;
+            height: 64px;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        nav li {
+            margin: 12px 0;
+        }
+
+        nav a {
+            color: #f2f2f2;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #00aaff;
+        }
+
+        main {
+            padding: 40px;
+            flex-grow: 1;
+        }
+
+        header h1 {
+            margin: 0 0 20px 0;
+            font-size: 2rem;
+            letter-spacing: 0.05em;
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 768px) {
+            body {
+                flex-direction: column;
+            }
+
+            .side-panel {
+                width: 100%;
+                flex-direction: row;
+                justify-content: space-between;
+                border-right: none;
+                border-bottom: 1px solid #333;
+            }
+
+            nav ul {
+                display: flex;
+                flex-direction: row;
+                gap: 20px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            .terminal-type {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* FOOTER STYLING */
+        .footer {
+            margin-top: 60px;
+            padding: 20px;
+            text-align: center;
+            font-family: 'VT323', monospace;
+            color: #f5f5f5;
+            opacity: 0.8;
+            border-top: 1px solid #333;
+        }
+
+        .footer a {
+            text-decoration: underline;
+            text-shadow: 0 0 6px #dd7c1a;
+        }
+
+        .footer a:link {
+            color: #dd7c1a;
+        }
+
+        .footer a:visited {
+            color: #dd7c1a;
+        }
+
+        .footer a:hover {
+            color: #ff8c00;
+        }
+
+        .footer a:active {
+            color: #dd7c1a;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="side-panel">
+        <button id="icon-btn">
+            <img src="your-img.jpg" alt="system icon">
+        </button>
+
+        <nav>
+            <ul>
+                <li><a href="#">BREACH LOG</a></li>
+                <li><a href="#">REDACTED FILES</a></li>
+                <li><a href="#">SYSTEM STATUS</a></li>
+                <li><a href="#">UNAUTHORIZED ACCESS</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <main>
+        <header>
+            <h1>THIS PAGE DOESN'T EXIST</h1>
+        </header>
+
+        <section>
+            <h2>ZONE ██ RESTRICTED</h2>
+            <p>This area contains classified content.</p>
+        </section>
+
+        <section class="terminal-text">
+            <p class="terminal-type" style="animation-delay: 0s;">BOOT SEQUENCE INITIALIZED...</p>
+            <p class="terminal-type" style="animation-delay: 2s;">LOADING CLASSIFIED MODULES...</p>
+            <p class="terminal-type" style="animation-delay: 4s;">ACCESS LEVEL: UNKNOWN...</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>PUBLIC DOMAIN // Released under <a href="https://unlicense.org/">The Unlicense</a> // NO RIGHTS RESERVED</p>
+    </footer>
+
+</body>
+</html>
